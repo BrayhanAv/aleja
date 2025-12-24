@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="./asset/css/index.css">
+    <title>Aleja Gift</title>
+</head>
+<body>
+    <audio id="background-music" loop autoplay>
+        <source src="./asset/vid/song.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <div class="fondo-trans"></div>
+    
+    <button id="prev"><span class="material-symbols-outlined">arrow_circle_left</span></button>
+    <main>
+        <div id="map"></div>
+    </main>
+    <button id="next"><span class="material-symbols-outlined">arrow_circle_right</span></button>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""></script>
+    <script src="./asset/js/snow.js"></script>
+    <script src="./asset/js/index.js"></script>
+</body>
+</html>
